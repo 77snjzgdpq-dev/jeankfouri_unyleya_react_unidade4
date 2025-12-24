@@ -1,0 +1,29 @@
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+    background-color: #222;
+    color: white;
+}
+
+.container_info_header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.container_info_header button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+
+    background-color: #ff4d4d;
+    color: white;
+    cursor: pointer;
+}
+
+.container_info_header button:hover {
+    background-color: #e63b3b;
+}
